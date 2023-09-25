@@ -1,6 +1,6 @@
-NAME    :Mohammadadil Ibrahim Motikar
-COLLEGE :KLE technological university
-BRANCH  :Mechanical engineering
-SPORTS  :Badminton , Shotput 
-HOBBIES :Games , Music
+1.NAME    :Mohammadadil Ibrahim Motikar
+2.COLLEGE :KLE technological university
+3.BRANCH  :Mechanical engineering
+4.SPORTS  :Badminton , Shotput  
+5.HOBBIES :Games , Music
   
